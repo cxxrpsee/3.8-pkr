@@ -1,0 +1,7 @@
+﻿  3.8.cpp
+  UnitTest1.cpp
+C:\Users\Артём\source\repos\3.8\UnitTest1\UnitTest1.cpp(30,5): error C2084: function 'int main(void)' already has a body
+      C:\Users\Артём\source\repos\3.8\3.8\3.8.cpp(141,5):
+      see previous definition of 'main'
+  
+  Generating Code...
